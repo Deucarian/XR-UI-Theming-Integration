@@ -1,8 +1,8 @@
-# Deucarian XR UI Theming Integration
+# KernKit XR UI Theming Integration
 
 ## What this is
 
-Deucarian XR UI Theming Integration is an optional package for projects that use both `com.deucarian.xr-ui` and `com.deucarian.theming`. It maps Deucarian Theming color roles into an XR UI runtime palette while keeping the XR UI core package fully functional on its own.
+KernKit XR UI Theming Integration is an optional package for projects that use both `com.deucarian.xr-ui` and `com.deucarian.theming`. It maps KernKit Theming color roles into an XR UI runtime palette while keeping the XR UI core package fully functional on its own.
 
 Package ID: `com.deucarian.xr-ui.theming-integration`
 
@@ -10,7 +10,7 @@ Current package version: `0.3.1` (Theming `1.10.0`, XR UI `0.4.0`).
 
 ## When to use it
 
-- You use Deucarian XR UI and want project themes to drive XR control colors.
+- You use KernKit XR UI and want project themes to drive XR control colors.
 - You already have a `DeucarianThemeProvider` in the scene or app shell.
 - You want missing theme roles to fall back to the neutral XR UI palette instead of hard failing.
 
@@ -52,11 +52,11 @@ scopes, feature switches and legacy fallback behavior.
 
 ## Samples
 
-- `Themed Pressable Controls`: setup notes for applying Deucarian Theming colors to XR UI controls.
+- `Themed Pressable Controls`: setup notes for applying KernKit Theming colors to XR UI controls.
 
 ## Public API map
 
-- `XrUiThemePaletteIntegration`: theme target behavior that resolves built-in Deucarian color roles into an `XrUiColorPalette` and optionally installs it as the runtime palette.
+- `XrUiThemePaletteIntegration`: theme target behavior that resolves built-in KernKits color roles into an `XrUiColorPalette` and optionally installs it as the runtime palette.
 
 ## Integrations
 
