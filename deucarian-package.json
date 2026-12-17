@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.xr-ui.theming-integration",
-  "displayName": "Deucarian XR UI Theming Integration",
+  "displayName": "KernKit XR UI Theming Integration",
   "samplePolicy": "playable-scene",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
