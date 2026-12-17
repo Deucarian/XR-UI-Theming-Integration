@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.xr-ui.theming-integration",
   "version": "0.3.1",
-  "displayName": "Deucarian XR UI Theming Integration",
-  "description": "Optional integration that maps Deucarian Theming color roles into Deucarian XR UI palettes.",
+  "displayName": "KernKit XR UI Theming Integration",
+  "description": "Optional integration that maps KernKit Theming color roles into KernKit XR UI palettes.",
   "unity": "2022.3",
   "author": {
     "name": "Deucarian"
@@ -12,7 +12,7 @@
     "url": "git+https://github.com/Deucarian/XR-UI-Theming-Integration.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "xr",
     "ui",
     "theme",
@@ -27,7 +27,7 @@
   "samples": [
     {
       "displayName": "Themed Pressable Controls",
-      "description": "Setup notes for applying Deucarian Theming colors to XR UI controls.",
+      "description": "Setup notes for applying KernKit Theming colors to XR UI controls.",
       "path": "Samples~/Themed Pressable Controls"
     }
   ]
